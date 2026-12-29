@@ -17,7 +17,7 @@ I’m a final-year B.E. student looking for embedded firmware internships and en
 
 - **Demonstrated in these projects** — Embedded C, Python, STM32, Arm Cortex-M4, CMSIS, STM32 HAL, bare-metal peripherals, interrupts, timers, PWM, UART, SPI and I2C.
 - **Signal processing and updates** — AC RMS, FFT frequency estimation, optical period filtering, NanoEdge AI and flash bootloaders.
-- **Additional experience and fundamentals** — C++, ESP32, PIC, ADC, DMA, CAN and FreeRTOS fundamentals.
+- **Additional experience and fundamentals** — ESP32, PIC and ADC fundamentals.
 - **Tools** — STM32CubeIDE, Arm GCC, Git, GitHub Actions and NanoEdge AI Studio.
 
 [GitHub profile](https://github.com/shadab-uchiha)
