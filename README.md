@@ -1,13 +1,23 @@
 # Mohamed Shadab Raza S
 
-Embedded firmware student focused on **STM32**, **bare-metal C**, bootloaders, and hardware-interfaced sensor systems (Salem, Tamil Nadu, India).
+**Embedded Firmware Developer | Electrical and Electronics Engineering | 2027 Graduate**
+Salem, Tamil Nadu, India
 
-## Public Projects (NUCLEO-L432KC / STM32L432KC)
+I’m a final-year B.E. student looking for embedded firmware internships and entry-level roles. I work primarily with the STM32L432KC. My projects cover firmware updates, sensor acquisition and recovery when a peripheral stops responding.
 
-| Repository | What it is | Key tech | Verification |
-|---|---|---|---|
-| [stm32-uart-bootloader](https://github.com/shadab-uchiha/stm32-uart-bootloader) | Dual-slot UART firmware bootloader with CRC32 validation, redundant metadata pages, and factory fallback | Bare-metal C, Flash IAP, Cortex-M4 `VTOR`/`MSP` handoff, Python uploader | Host `unittest` + ARM cross-build CI; revised code not yet re-tested on board |
-| [STM32-EdgeAI-Motor-Monitoring](https://github.com/shadab-uchiha/STM32-EdgeAI-Motor-Monitoring) | DC motor vibration monitoring, optical RPM sensing, FFT/RMS analysis, and NanoEdge AI anomaly detection | STM32L4 HAL, SPI (`ADXL345`), I2C (`SSD1306`), `TIM1`/`TIM2`, CMSIS-DSP, NanoEdge AI | Bench photos, video & UART log recorded on [`v1.0-bench`](https://github.com/shadab-uchiha/STM32-EdgeAI-Motor-Monitoring/tree/v1.0-bench); later commits unit-tested on host |
-| [stm32-ultrasonic-sensor-monitor](https://github.com/shadab-uchiha/stm32-ultrasonic-sensor-monitor) | Ultrasonic distance and environmental telemetry monitor with OLED readout and I2C bus recovery | Bare-metal C, `TIM2` 1 µs capture (`HC-SR04`), I2C (`BMP280`, `SSD1306`), `USART1` | Host C11 unit tests + ARM cross-build CI; earlier prototype shown in media |
+## Featured projects
 
-*Hardware for these projects has been dismantled; each repository clearly notes which code snapshot matches its bench evidence vs. later host-tested updates.*
+| Project | Engineering work | Verification |
+|---|---|---|
+| [STM32 UART Firmware Bootloader](https://github.com/shadab-uchiha/stm32-uart-bootloader) | Dual flash slots, CRC32 image checks, redundant metadata and a Python serial uploader. | Original UART prototype. Revised boot decisions and interrupted writes tested on a PC. Bootloader and both applications cross-linked. |
+| [STM32 Edge AI Motor Monitoring](https://github.com/shadab-uchiha/STM32-EdgeAI-Motor-Monitoring) | SPI vibration acquisition, timer input capture for optical RPM, Hann-windowed FFT and NanoEdge AI learning and detection. | [Bench recording and results](https://github.com/shadab-uchiha/STM32-EdgeAI-Motor-Monitoring/tree/v1.0-bench). Revised DSP host-tested and firmware linked with Library 67. |
+| [STM32 Bare-Metal Sensor Monitor](https://github.com/shadab-uchiha/stm32-ultrasonic-sensor-monitor) | TIM2-based pulse-width measurement using GPIO polling, BMP280 compensation, OLED output and I2C recovery. | Prototype photos and video. Revised code cross-linked. Host tests cover timing, display and missing-device handling. |
+
+## Technical skills
+
+- **Demonstrated in these projects** — Embedded C, Python, STM32, Arm Cortex-M4, CMSIS, STM32 HAL, bare-metal peripherals, interrupts, timers, PWM, UART, SPI and I2C.
+- **Signal processing and updates** — AC RMS, FFT frequency estimation, optical period filtering, NanoEdge AI and flash bootloaders.
+- **Additional experience and fundamentals** — C++, ESP32, PIC, ADC, DMA, CAN and FreeRTOS fundamentals.
+- **Tools** — STM32CubeIDE, Arm GCC, Git, GitHub Actions and NanoEdge AI Studio.
+
+[GitHub profile](https://github.com/shadab-uchiha)
